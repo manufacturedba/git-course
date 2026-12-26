@@ -23,6 +23,8 @@ path/var/log/some/where/
 # Webstorm [IDE] Directory
 .idea/*
 
+#Visual Studio
+.vs/*
 
 # OR 
 # git config --global core.excludesfile ~/.gitignore_global
